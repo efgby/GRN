@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local experiment artifacts
+results/
+model/
+Results*/
+*.pt
+*.pth
+*.ckpt
+
+# SVGRN generated training outputs; keep source code and example input data.
+SVGRN-main/out_stage1/
+SVGRN-main/out_stage2/
+
+# Local/editor files
+.DS_Store
+.vscode/
+*.log
